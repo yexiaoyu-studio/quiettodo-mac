@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" fill="none">
+  <title>QuietTodo</title>
+  <defs>
+    <linearGradient id="pine" gradientUnits="userSpaceOnUse" x1="484" y1="85" x2="550" y2="927"><stop stop-color="#227466"/><stop offset="1" stop-color="#125449"/></linearGradient>
+    <path id="tile" d="M512 100 C688 100 755 100 817 130 C850 146 878 174 894 207 C924 269 924 336 924 512 C924 688 924 755 894 817 C878 850 850 878 817 894 C755 924 688 924 512 924 C336 924 269 924 207 894 C174 878 146 850 130 817 C100 755 100 688 100 512 C100 336 100 269 130 207 C146 174 174 146 207 130 C269 100 336 100 512 100 Z"/>
+    <clipPath id="inside"><use href="#tile"/></clipPath>
+  </defs>
+  <use href="#tile" fill="url(#pine)"/>
+  <use href="#tile" stroke="#e4fff6" stroke-opacity=".15" stroke-width="8" clip-path="url(#inside)"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#a1e5cd" stroke-width="71" d="M721.7236 497.6449 A233 233 0 1 1 569.6907 303.0516"/>
+    <path stroke="#fafff8" stroke-width="84" d="M382 502 L470 592 L766 297"/>
+  </g>
+</svg>
