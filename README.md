@@ -2,6 +2,12 @@
 
 一块悬浮在桌面上的本地待办。不用注册，不用打开项目管理工具，想起一件事就记，做完就勾掉。
 
+## 下载安装
+
+[下载 QuietTodo 1.8.4（Mac）](https://github.com/yexiaoyu-studio/quiettodo-mac/releases/download/v1.8.4/QuietTodo-1.8.4-Mac.zip)。解压后把 `QuietTodo.app` 拖入「应用程序」，无需 Xcode。
+
+支持 macOS 13 或更新版本，包含 Apple 芯片及 Intel 架构（已在 Apple 芯片 Mac 上验证）。此构建未经 Apple 公证，首次打开时系统可能显示安全提示。升级时先退出旧版，再替换同名应用，保留本机待办与设置。
+
 ## 界面
 
 | 分组待办 | 完成统计 |
